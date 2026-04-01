@@ -1,0 +1,202 @@
+[ 
+    {
+        "dialogue": "Good morning, my new pupil. We shall proceed at once.", 
+        "index": 0, 
+        "section": "Introduction" 
+    },
+        {
+        "dialogue": "Pray tell me your name, please.", 
+        "index": 1, 
+        "section": "Introduction" 
+    },
+        {
+        "dialogue": "Much obliged, [Name].", 
+        "index": 2, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "My name is Miss Augusta Ainsworth-Sinclair. You may address me as Miss Sinclair.", 
+        "index": 3, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "I am a governess here to educate you in matters of English, reading, writing, and speaking with propriety.",
+        "index": 4, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "To begin our instruction, we will commence with this morning's exercise. Your task will be to guess ten proper terms.",
+        "index": 5, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "We will start with a five-letter term, and each time you guess correctly, I shall add a letter to the next term.",
+        "index": 6, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "I shall allow you to name letters in the term or name the term itself.",
+        "index": 7, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "If you name five incorrect letters or incorrect terms, I will have one letter removed from the next term.",
+        "index": 9, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "I may also reveal one letter that is in the term if you ask me for a hint.",
+        "index": 10, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "But I can only provide you with one hint per word, so use them sparingly.",
+        "index": 11, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "You will not be able to complete this task until you find the correct fifteen-letter term.",
+        "index": 12, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "This exercise is intended to improve your vocabulary and to strengthen your reading and comprehension.",
+        "index": 13, 
+        "section": "Introduction" 
+    },
+    {
+        "dialogue": "I hope you will be on your best behavior today and be able to complete this task without delay.",
+        "index": 14, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "Shall we begin?",
+        "index": 15, 
+        "section": "Introduction" 
+    }, 
+    {
+        "dialogue": "Let's start with our first five-letter term?",
+        "index": 16, 
+        "section": "Introduction" 
+    },   
+    {
+        "dialogue": "Please choose a letter, [playerName]?",
+        "index": 0, 
+        "section": "Choose A Letter" 
+    }, 
+    {
+        "dialogue": "Please name a letter, [playerName]?",
+        "index": 1, 
+        "section": "Choose A Letter" 
+    }, 
+    {
+        "dialogue": "A letter, please, [playerName]?",
+        "index": 2, 
+        "section": "Choose A Letter" 
+    }, 
+    {
+        "dialogue": "What letter do you suppose is in the word, [playerName]?",
+        "index": 3, 
+        "section": "Choose A Letter" 
+    }, 
+    {
+        "dialogue": "Make a conjecture, [playerName]?",
+        "index": 4, 
+        "section": "Choose A Letter" 
+    },  
+    {
+        "dialogue": "What do you surmise the correct term is?, [playerName]?",
+        "index": 0, 
+        "section": "Choose A Word" 
+    }, 
+    {
+        "dialogue": "Can you guess what the correct term is, [playerName]?",
+        "index": 1, 
+        "section": "Choose A Word" 
+    }, 
+    {
+        "dialogue": "Make a conjecture, [playerName]?",
+        "index": 2, 
+        "section": "Choose A Word" 
+    }, 
+    {
+        "dialogue": "And your conjecture is…?",
+        "index": 3, 
+        "section": "Choose A Word" 
+    }, 
+    {
+        "dialogue": "“What do you suppose the correct term is, [playerName]?",
+        "index": 4, 
+        "section": "Choose A Word" 
+    }, 
+    {
+        "dialogue": "Yes, that would be correct, [playerName].",
+        "index": 0, 
+        "section": "Correct Letter" 
+    },    
+    {
+        "dialogue": "That letter is in the term [playerName].",
+        "index": 1, 
+        "section": "Correct Letter" 
+    }, 
+    {
+        "dialogue": "Yes, correct conjecture, [playerName].",
+        "index": 2, 
+        "section": "Correct Letter" 
+    }, 
+    {
+        "dialogue": "Yes, there is a [letter] in the term, [playerName]. ",
+        "index": 3, 
+        "section": "Correct Letter" 
+    }, 
+    {
+        "dialogue": "No, you are not correct, [playerName]. ",
+        "index": 0, 
+        "section": "Wrong Letter" 
+    }, 
+    {
+        "dialogue": "No, that would not be right, [playerName].",
+        "index": 1, 
+        "section": "Wrong Letter" 
+    }, 
+    {
+        "dialogue": "No, that would not be correct, [playerName].",
+        "index": 2, 
+        "section": "Wrong Letter" 
+    }, 
+    {
+        "dialogue": "Try again, [playerName].",
+        "index": 3, 
+        "section": "Wrong Letter" 
+    }, 
+    {
+        "dialogue": "Incorrect, [playerName].",
+        "index": 4, 
+        "section": "Wrong Letter" 
+    },  
+    {
+        "dialogue": "Unfortunately, you're conjecture was incorrect. The correct term is [word]. A [word] is a [definition]. Let’s try another [wordCount] letter word.",
+        "index": 0, 
+        "section": "Lost All Guesses" 
+    }, 
+    {
+        "dialogue": "Correct conjecture, [playerName]. A [word] is a [definition]. Let's move on to the next word. ",
+        "index": 0, 
+        "section": "Correct Word" 
+    },   
+    {
+        "dialogue": "Well, I must say I am very impressed.",
+        "index": 0, 
+        "section": "Ending" 
+    }, 
+    {
+        "dialogue": "You were able to surmise all of the correct words.",
+        "index": 1, 
+        "section": "Ending" 
+    }, 
+    {
+        "dialogue": "Great job, you have the makings of a truly great [playerTitle].",
+        "index": 2, 
+        "section": "Ending" 
+    }      
+]
